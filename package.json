@@ -1,0 +1,18 @@
+{
+  "name": "lightcode",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "server",
+    "cli"
+  ],
+  "scripts": {
+    "dev:server": "bun --filter @lightcode/server dev",
+    "dev:cli": "bun --filter @lightcode/cli dev",
+    "typecheck": "bun --filter '*' typecheck"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}
