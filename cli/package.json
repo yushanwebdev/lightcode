@@ -1,0 +1,17 @@
+{
+  "name": "@lightcode/cli",
+  "private": true,
+  "type": "module",
+  "module": "src/index.ts",
+  "bin": {
+    "lightcode": "src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opentui/core": "latest"
+  }
+}
