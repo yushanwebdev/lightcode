@@ -1,17 +1,22 @@
 {
   "name": "@lightcode/cli",
-  "private": true,
+  "module": "src/index.tsx",
   "type": "module",
-  "module": "src/index.ts",
+  "private": true,
   "bin": {
-    "lightcode": "src/index.ts"
+    "lightcode": "src/index.tsx"
   },
   "scripts": {
-    "dev": "bun run src/index.ts",
-    "start": "bun run src/index.ts",
+    "dev": "bun run --watch src/index.tsx",
+    "start": "bun run src/index.tsx",
     "typecheck": "tsc --noEmit"
   },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
   "dependencies": {
-    "@opentui/core": "latest"
+    "@opentui/core": "^0.2.1",
+    "@opentui/react": "^0.2.1",
+    "react": "^19.2.4"
   }
 }
