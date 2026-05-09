@@ -7,8 +7,8 @@
     "cli"
   ],
   "scripts": {
-    "dev:server": "bun --cwd server run dev",
-    "dev:cli": "bun --cwd cli run dev",
+    "dev:server": "bun run --cwd server dev",
+    "dev:cli": "bun run --cwd cli dev",
     "typecheck": "bun --filter '*' typecheck"
   },
   "devDependencies": {
