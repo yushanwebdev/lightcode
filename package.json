@@ -7,8 +7,8 @@
     "cli"
   ],
   "scripts": {
-    "dev:server": "bun --filter @lightcode/server dev",
-    "dev:cli": "bun --filter @lightcode/cli dev",
+    "dev:server": "bun --cwd server run dev",
+    "dev:cli": "bun --cwd cli run dev",
     "typecheck": "bun --filter '*' typecheck"
   },
   "devDependencies": {
